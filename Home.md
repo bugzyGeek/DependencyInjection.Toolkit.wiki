@@ -180,4 +180,4 @@ Please read our [Code of Conduct](https://github.com/bugzyGeek/DependencyInjecti
 
 # License
 
-This project is licensed under the MIT License. See the [LICENSE](https://github.com/bugzyGeek/DependencyInjection.Toolkit/blob/main/LICENSE) file for details.
+This project is licensed under the MIT License. See the [LICENSE](https://github.com/bugzyGeek/DependencyInjection.Toolkit/blob/master/LICENSE.txt) file for details.
